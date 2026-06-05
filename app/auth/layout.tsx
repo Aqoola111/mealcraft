@@ -4,7 +4,9 @@ interface Layoutprops {
 
 const Layout = ({children}: Layoutprops) => {
 	return (
-		<div>Layout</div>
+		<div className='min-h-screen flex items-center justify-center'>
+			{children}
+		</div>
 	)
 }
 export default Layout
